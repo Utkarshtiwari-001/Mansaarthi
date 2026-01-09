@@ -1,4 +1,4 @@
-// // const GROQ_API_KEY = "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";
+// // const GROQ_API_KEY = "import.meta.env.VITE_GROQ_API_KEY";
 import React, { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -9,7 +9,7 @@ import thinkingVideo from "../assets/speaking.mp4";
 import speakingVideo from "../assets/speaking.mp4";
 
 // ----------------- GROQ CONFIG -----------------
-const GROQ_API_KEY = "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";
+const GROQ_API_KEY = "import.meta.env.VITE_GROQ_API_KEY";
 const MODEL = "llama-3.3-70b-versatile";
 
 // ----------------- AVATAR STATE → VIDEO MAP -----------------
