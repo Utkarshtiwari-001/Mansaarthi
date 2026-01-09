@@ -615,8 +615,6 @@ export default function VideoChat() {
 // import thinkingVideo from "../assets/speaking.mp4";
 // import speakingVideo from "../assets/speaking.mp4";
 
-// // ----------------- GROQ CONFIG -----------------
-// const GROQ_API_KEY = "API KEy";
 // const MODEL = "llama-3.3-70b-versatile";
 
 // // ----------------- AVATAR STATE → VIDEO MAP -----------------
